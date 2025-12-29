@@ -1,0 +1,5 @@
+#  π”√±„Ω›Ω≈±æ
+./run.sh src/test.z --ir
+./run.sh src/test.z --ast
+./run.sh src/test.z
+

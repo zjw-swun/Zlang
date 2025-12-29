@@ -1,0 +1,7 @@
+fn main() {
+    helper(5) + 2
+}
+
+fn helper(x) {
+    x * x + 10
+}
